@@ -132,6 +132,7 @@ Sources: [plan and deduction rules](https://docs.bigmodel.cn/cn/coding-plan/over
 - [One API](https://github.com/songquanpeng/one-api): key management and redistribution.
 - [Sub2API](https://github.com/Wei-Shaw/sub2api): subscription quota distribution and account groups.
 - [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI): CLI/OAuth and multi-account proxying.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel): MIT-licensed self-hosted AI API gateway with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 
 These projects provide software. Operators still manage upstream credentials, deployment, quotas, and provider rules.
 

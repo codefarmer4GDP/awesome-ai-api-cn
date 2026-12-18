@@ -138,6 +138,7 @@ TokenDos 的可辨识之处是把供应方闲置会员会话纳入可选算力�
 | [One API](https://github.com/songquanpeng/one-api) | API Key 管理与二次分发 | 管理渠道、额度与服务运行 |
 | [Sub2API](https://github.com/Wei-Shaw/sub2api) | 订阅额度分发、上游账号和分组管理 | 管理账号凭据、配额与上游条款要求 |
 | [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | CLI/OAuth 账号代理，多协议与多账号接入 | 自行授权、部署代理并处理客户端变化 |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | 开源自托管 AI API 网关 / Token 中转站，兼容 OpenAI 与 Anthropic，支持密钥池故障转移、限流与预付计费 | 部署与维护网关，自行接入上游密钥并配置计费 |
 
 部署前查看当前许可证、功能文档和上游规则。对订阅账号的代理或共享，还需确认账号使用与额度限制。
 
