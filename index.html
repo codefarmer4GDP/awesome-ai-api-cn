@@ -64,7 +64,7 @@
       <div class="filter-row" id="directory-filters" hidden>
         <label class="search-label">查找服务或能力<input id="service-search" type="search" placeholder="例如：缓存、会员、团队" autocomplete="off"></label>
         <label>使用场景<select id="service-category"><option value="all">全部场景</option><option value="sharing">会员算力共享</option><option value="routing">路由与提供商选择</option><option value="multimodal">多模态接入</option><option value="coding">编程与团队额度</option><option value="official">官方 API</option></select></label>
-        <p id="filter-count" class="muted small" role="status">显示 9 项服务</p>
+        <p id="filter-count" class="muted small" role="status">显示 10 项服务</p>
       </div>
       <div class="service-grid">
         <article class="service-card" data-category="sharing coding" id="tokendos">
@@ -87,6 +87,13 @@
           <h4>值得关注</h4><p>多模态接口资料，Claude / Gemini 原生接入说明，以及模型映射、回退和应用生态。</p>
           <h4>选用条件</h4><p>能力依模型和接口而异。Anthropic 兼容接口标为 Beta，应与 Claude 原生接口分别核对；应用生态优惠排除 Claude。</p>
           <div class="card-sources"><a href="https://docs.aihubmix.com/en">功能文档</a><a href="https://docs.aihubmix.com/en/api/Claude-Native">Claude 原生接口</a><a href="https://aihubmix.com/">应用优惠</a></div>
+        </article>
+        <article class="service-card" data-category="multimodal" id="ace-data-cloud">
+          <div class="card-heading"><h3><a href="https://platform.acedata.cloud/">Ace Data Cloud ↗</a></h3><span class="tag">多模态</span></div>
+          <p class="card-intro">适合在一个项目里接入聊天和媒体模型。</p>
+          <h4>值得关注</h4><p>OpenAI 兼容聊天接口，以及图像、音频和视频的公开接入文档。</p>
+          <h4>选用条件</h4><p>媒体服务使用各自接口及计价单位。按量扣 Credits，兑换取决于已购套餐。已消耗额度通常不退款。由平台团队提交资料。</p>
+          <div class="card-sources"><a href="https://docs.acedata.cloud/zh-Hans/quickstart">接入</a><a href="https://platform.acedata.cloud/models">模型</a><a href="https://docs.acedata.cloud/zh-Hans/pricing/overview">费用</a><a href="https://docs.acedata.cloud/zh-Hans/faq/billing">退款</a></div>
         </article>
         <article class="service-card" data-category="routing coding" id="zenmux">
           <div class="card-heading"><h3><a href="https://zenmux.ai/">ZenMux ↗</a></h3><span class="tag">用量观察</span></div>

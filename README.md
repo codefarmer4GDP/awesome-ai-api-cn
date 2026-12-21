@@ -19,6 +19,7 @@
 | [TokenDos](https://www.tokendos.com/) | 比较低价节点；消费或供应闲置会员算力 | 会员会话共享、供应方独立报价、首充与邀请活动、在线鹈鹕测试及历史结果 | 来源多，需自行筛选渠道；会员共享依赖 Agent 和在线供应端，实时供给需确认 |
 | [OpenRouter](https://openrouter.ai/) | 在应用中控制提供商、故障回退与数据策略 | 请求级指定提供商，按价格/延迟/吞吐排序，数据保留策略筛选 | 充值有平台费用；限制提供商会减少可用回退线路 |
 | [AIHubMix](https://aihubmix.com/) | 同时接入文本、图像、音视频等能力 | 多模态接口、Claude/Gemini 原生接入文档、模型映射与应用生态 | 能力依模型和接口而异；应用生态优惠不包含 Claude |
+| [Ace Data Cloud](https://platform.acedata.cloud/) | 同一平台接入聊天和媒体模型 | OpenAI 兼容 Chat Completions，公开模型目录与媒体接入文档 | 媒体协议和计量单位因模型与参数而异；Credits 换算取决于套餐 |
 | [ZenMux](https://zenmux.ai/) | 多协议聚合、自动路由和调用成本观察 | OpenAI/Anthropic/Vertex 接入、用量明细、异常赔付记录 | Builder 订阅限制用途和速率；赔付需看触发规则与实际记录 |
 | [AIGoCode](https://www.aigocode.com/) | 规律的 AI 编程用量与团队额度管理 | 四周订阅、每周额度、余额接续、团队成员与 Key 管理 | 额度有时间窗口；部分线路只允许 Claude Code 使用 |
 | [DeepSeek 官方 API](https://api-docs.deepseek.com/) | 主要使用 DeepSeek，直接按厂商规则接入 | 原厂模型和计费文档，缓存与峰谷价格公开 | 模型范围集中于 DeepSeek；具体能力及并发按官方模型规则确认 |
@@ -33,7 +34,7 @@
 - [缓存命中率成本算例网页](https://codefarmer4gdp.github.io/awesome-ai-api-cn/guides/cache-cost.html)（[English](https://codefarmer4gdp.github.io/awesome-ai-api-cn/guides/cache-cost.en.html)）：直接阅读虚构报价、临界值与充值费影响，从费用表打开预填计算器。
 - [会员共享选型指南](guides/member-session-sharing.md)（[English](guides/member-session-sharing.en.md)）：区分周期套餐、团队额度、自建订阅代理与供应方远程会话，核对路由、供给、数据处理和双方成本。
 - [渠道证据核验指南](guides/channel-evidence.md)（[English](guides/channel-evidence.en.md)）：把报价、路由、鹈鹕样本和账单对应到可支持的结论，区分公开文档、平台记录和自己的调用观察。
-- [服务目录 JSON](data/services.json)：9 项服务与套餐的用途、优势、限制与来源；按公开资料整理，未建立实时可用性或性能排名。
+- [服务目录 JSON](data/services.json)：10 项服务与套餐的用途、优势、限制与来源；按公开资料整理，未建立实时可用性或性能排名。
 - [实测记录模板](examples/evaluation-record.template.json)：记录节点、请求条件、原始用量与扣费，供读者脱敏后投稿。
 
 ## 快速开始
@@ -78,6 +79,14 @@ TokenDos 的可辨识之处是把供应方闲置会员会话纳入可选算力�
 适合：同时使用文本和多模态模型、重视客户端接入资料的用户。
 
 来源：[产品与能力文档](https://docs.aihubmix.com/en) · [Claude 原生接口](https://docs.aihubmix.com/en/api/Claude-Native) · [Anthropic 兼容接口](https://docs.aihubmix.com/en/api/Anthropic-Compatible) · [官网应用优惠说明](https://aihubmix.com/)。
+
+### Ace Data Cloud：聊天接口与媒体模型
+
+聊天可用 OpenAI 兼容的 Chat Completions。图像、语音和视频则各有接入说明，适合在一个应用里同时使用聊天和媒体模型。
+
+按量 API 使用 Credits 扣费。控制台以美元显示参考价格，Credits 与美元的换算取决于购买的套餐。聊天费用随用量而变，媒体服务还要核对模型和参数，例如视频时长。已消耗的按量额度通常不能退款，具体条款以套餐为准。
+
+资料于 2026-12-21 由 Ace Data Cloud 运营团队提交，依据公开文档。 [接入说明](https://docs.acedata.cloud/zh-Hans/quickstart) · [模型目录](https://platform.acedata.cloud/models) · [计费](https://docs.acedata.cloud/zh-Hans/pricing/overview) · [退款](https://docs.acedata.cloud/zh-Hans/faq/billing)
 
 ### ZenMux：多协议、用量观察与异常赔付记录
 
