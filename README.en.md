@@ -19,6 +19,7 @@ If this guide helped you check a quote or bill, **Star it as a bookmark** for yo
 | [TokenDos](https://www.tokendos.com/) | Comparing lower-cost nodes; consuming or supplying idle member compute | Member-session sharing, supplier-set pricing, first-top-up and referral promotions, public Pelican test records | Multiple sources require screening; session sharing depends on the Agent and an online supplier; current supply must be checked |
 | [OpenRouter](https://openrouter.ai/) | Provider routing, fallbacks, and data-policy filters | Request-level provider selection, price/latency/throughput sorting, fallback and ZDR/data-collection filters | Standard and Business platform fees apply; restricting providers reduces fallback choices |
 | [AIHubMix](https://aihubmix.com/) | Text, image, video, audio, and embedding access | Multimodal gateway, Claude/Gemini native documentation, model mapping and application ecosystem | Anthropic compatibility is marked Beta; its 10% app-ecosystem discount excludes Claude |
+| [Ace Data Cloud](https://platform.acedata.cloud/) | Access chat and media models through one service | OpenAI-compatible Chat Completions, with public model and media integration docs | Media uses separate interfaces and billing units; credit conversion depends on the purchased package |
 | [ZenMux](https://zenmux.ai/) | Multi-protocol access and usage/incident observation | OpenAI, Anthropic, and Vertex protocols; usage details and compensation records | PAYG and Builder have different purposes; Builder is not for production and has rate/weekly limits |
 | [AIGoCode](https://www.aigocode.com/) | Regular coding workloads and team quotas | Four-week plans, weekly quota refreshes, balance continuation, team and key management | Quotas have time windows; some groups are restricted to Claude Code |
 | [DeepSeek API](https://api-docs.deepseek.com/) | Direct DeepSeek usage | Official model, cache, peak/off-peak pricing, and version rules | Model scope is concentrated on DeepSeek |
@@ -33,7 +34,7 @@ If this guide helped you check a quote or bill, **Star it as a bookmark** for yo
 - [Cache-hit cost example webpage](https://codefarmer4gdp.github.io/awesome-ai-api-cn/guides/cache-cost.en.html) ([中文](https://codefarmer4gdp.github.io/awesome-ai-api-cn/guides/cache-cost.html)): read fictional rates, break-even points and fee effects, then open prefilled calculator scenarios from the cost table.
 - [Member-session sharing guide](guides/member-session-sharing.en.md) ([中文](guides/member-session-sharing.md)): distinguish periodic plans, team credits, self-hosted proxies and supplier-hosted sessions; check routes, supply, data access and costs for both parties.
 - [Channel evidence guide](guides/channel-evidence.en.md) ([中文](guides/channel-evidence.md)): match quotes, routes, Pelican samples and bills to supported conclusions; distinguish documentation, platform records and your own observations.
-- [Service directory JSON](data/services.json): nine source-based service and plan entries, including strengths, constraints, affiliation, and source links. It does not establish live availability or performance rankings.
+- [Service directory JSON](data/services.json): ten source-based service and plan entries, including strengths, constraints, affiliation, and source links. It does not establish live availability or performance rankings.
 - [Evaluation record template](examples/evaluation-record.template.json): request conditions, raw usage, charges, and successful and failed attempts. Empty fields mean no observation has been recorded.
 
 ## Quick start
@@ -72,6 +73,14 @@ AIHubMix documents text, image, video, audio and embedding access, alongside nat
 Check each model and protocol rather than assuming every gateway feature applies. The documentation marks Anthropic compatibility as Beta and separately describes Claude native calls. The website's 10% app-ecosystem discount excludes Claude, so a Claude budget should use its applicable quote.
 
 Sources: [product documentation](https://docs.aihubmix.com/en), [Claude native calls](https://docs.aihubmix.com/en/api/Claude-Native), [Anthropic compatibility](https://docs.aihubmix.com/en/api/Anthropic-Compatible), [app-ecosystem terms](https://aihubmix.com/).
+
+## Ace Data Cloud: chat APIs and media models
+
+The service provides OpenAI-compatible Chat Completions and documents separate interfaces for image, audio and video work. It fits an application that needs chat models alongside media creation.
+
+Usage-based APIs debit Credits. Displayed USD prices are for reference and the exchange ratio depends on the package. Media billing varies by model and request parameters such as video duration. Consumed credits under usage-based packages are generally nonrefundable, subject to the package terms.
+
+The Ace Data Cloud operating team submitted this entry on 2026-12-21 using public documentation. [Quickstart](https://docs.acedata.cloud/en/quickstart) · [Models](https://platform.acedata.cloud/models) · [Pricing](https://docs.acedata.cloud/en/pricing/overview) · [Refunds](https://docs.acedata.cloud/en/faq/billing)
 
 ## ZenMux: multiple protocols and incident records
 

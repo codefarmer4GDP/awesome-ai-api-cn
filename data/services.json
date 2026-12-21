@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "information_date": "2026-10-30",
-  "information_date_policy": "Added Twinkle Model from community submission in Issue #3 with website and pricing verified on 2026-10-30; existing evidence dates remain unchanged.",
+  "information_date": "2026-12-21",
+  "information_date_policy": "Added Ace Data Cloud from a vendor submission reviewed against public documentation on 2026-12-21; prior evidence dates are unchanged.",
   "guide_url": "https://github.com/codefarmer4GDP/awesome-ai-api-cn",
   "method": "public_documentation_review",
   "cross_provider_calling_tests": "not_conducted",
@@ -153,6 +153,46 @@
         {
           "role": "application_offer",
           "url": "https://aihubmix.com/"
+        }
+      ]
+    },
+    {
+      "id": "ace-data-cloud",
+      "name": "Ace Data Cloud",
+      "url": "https://platform.acedata.cloud/",
+      "type": "hosted_multimodal_aggregator",
+      "operator_affiliated_with_guide": false,
+      "documentation_reviewed_on": "2026-12-21",
+      "use_cases": [
+        "通过一个平台接入聊天与媒体模型",
+        "按模型和实际调用量核对预算"
+      ],
+      "documented_strengths": [
+        "OpenAI 兼容的 Chat Completions 接口",
+        "公开模型目录和图像、音频、视频接入文档"
+      ],
+      "constraints": [
+        "图像、音频和视频采用各自接口，需按模型与参数核对计量单位",
+        "按量 API 以 Credits 扣费，美元换算取决于购买的套餐",
+        "按量套餐的已消耗额度通常不能退款，具体条款以套餐为准",
+        "平台运营团队自荐，本文依据公开资料"
+      ],
+      "sources": [
+        {
+          "role": "documentation",
+          "url": "https://docs.acedata.cloud/zh-Hans/quickstart"
+        },
+        {
+          "role": "model_catalog",
+          "url": "https://platform.acedata.cloud/models"
+        },
+        {
+          "role": "pricing",
+          "url": "https://docs.acedata.cloud/zh-Hans/pricing/overview"
+        },
+        {
+          "role": "refunds",
+          "url": "https://docs.acedata.cloud/zh-Hans/faq/billing"
         }
       ]
     },
