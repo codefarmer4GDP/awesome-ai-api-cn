@@ -64,7 +64,7 @@
       <div class="filter-row" id="directory-filters" hidden>
         <label class="search-label">Find a service or capability<input id="service-search" type="search" placeholder="e.g. cache, sharing, teams" autocomplete="off"></label>
         <label>Use case<select id="service-category"><option value="all">All use cases</option><option value="sharing">Member compute sharing</option><option value="routing">Routing and provider choice</option><option value="multimodal">Multimodal access</option><option value="coding">Coding and team quotas</option><option value="official">Official APIs</option></select></label>
-        <p id="filter-count" class="muted small" role="status">Showing 9 services</p>
+        <p id="filter-count" class="muted small" role="status">Showing 10 services</p>
       </div>
       <div class="service-grid">
         <article class="service-card" data-category="sharing coding" id="tokendos">
@@ -129,6 +129,13 @@
           <h4>Strengths to notice</h4><p>Built on Sub2API, multi-group rate options (GPT from 0.1x); single API key covering GPT, Claude, Gemini, Grok, and multimodal models; Alipay top-up from ¥1 with invoice support.</p>
           <h4>Requirements &amp; constraints</h4><p>Launched in March 2026; test stability with small amounts first; Alipay only, no international credit cards; no independent third-party benchmark score or SLA guarantee yet.</p>
           <div class="card-sources"><a href="https://big-model.smart-agi.com/">Website</a><a href="https://big-model.smart-agi.com/model-plaza">Model plaza &amp; rates</a><a href="https://github.com/codefarmer4GDP/awesome-ai-api-cn/issues/3">Issue #3 record</a></div>
+        </article>
+        <article class="service-card" data-category="routing" id="mixai">
+          <div class="card-heading"><h3><a href="https://imixai.xyz/">MixAI ↗</a></h3><span class="tag">Model gateway</span></div>
+          <p class="card-intro">Check API formats before switching models.</p>
+          <h4>Strengths to notice</h4><p>The public catalog lists API formats and routing groups per model. For example, it lists both Chat Completions and Messages for <code>claude-sonnet-4-6</code>.</p>
+          <h4>Requirements &amp; constraints</h4><p>The usage notice limits use to testing, verification, integration, development, study and research. Upstream sources are unspecified per group. Operator submission without independent API tests.</p>
+          <div class="card-sources"><a href="https://imixai.xyz/pricing">Pricing</a><a href="https://imixai.xyz/api/pricing">Model catalog</a><a href="https://imixai.xyz/api/notice">Usage notice</a><a href="https://github.com/codefarmer4GDP/awesome-ai-api-cn/issues/10">Operator submission #10</a></div>
         </article>
       </div>
       <p id="no-results" class="empty-state" hidden>No matches. Try another keyword or select “All use cases”.</p>

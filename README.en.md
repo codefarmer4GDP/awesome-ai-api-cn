@@ -25,6 +25,7 @@ If this guide helped you check a quote or bill, **Star it as a bookmark** for yo
 | [SiliconFlow](https://siliconflow.cn/) | Multimodal integrations; invoice or dedicated-deployment needs | OpenAI/Anthropic chat protocols, multimodal and vector APIs, reserved instances and private-deployment options | Account-level per-model limits; free models require identity verification; only consumed amounts are invoiceable |
 | [GLM Coding Plan](https://docs.bigmodel.cn/cn/coding-plan/overview) | Periodic GLM use within supported coding tools | Points-based quotas, cache/off-peak deduction rules and MCP tools | Both five-hour and weekly caps; specified tools/endpoints only; no account sharing; subscriptions are non-refundable |
 | [Twinkle Model](https://big-model.smart-agi.com/) | Low-multiplier GPT & multimodal relay with small RMB top-up | Built on Sub2API, multi-group rates (GPT from 0.1x), ¥1 minimum Alipay top-up, invoices available | Launched March 2026; test with small amounts first; no independent third-party benchmark score yet |
+| [MixAI](https://imixai.xyz/) | Check whether an existing client can switch models without changing request formats | API formats and groups by model | Operator submission for testing and development, no per-group provenance or independent call tests |
 
 ## Reusable resources
 
@@ -116,6 +117,14 @@ Sources: [platform overview](https://docs.siliconflow.cn/cn/userguide/introducti
 The plan is personal to its subscriber and prohibits account sharing, resale and relaying. Buying periodic usage rights differs from supplying idle member sessions. Subscriptions renew automatically and are non-refundable; the reviewed guidance requires cancellation at least three days before the next charge. Check tool eligibility, endpoints, usage in each quota window and renewal conditions.
 
 Sources: [plan and deduction rules](https://docs.bigmodel.cn/cn/coding-plan/overview), [FAQ and endpoints](https://docs.bigmodel.cn/cn/coding-plan/faq), [account, concurrency and refund rules](https://docs.bigmodel.cn/cn/coding-plan/usage-notes), [Anthropic protocol compatibility](https://docs.bigmodel.cn/cn/guide/develop/claude/introduction). This is a documentation review, not a subscription, calling or refund test.
+
+## MixAI
+
+2026-12-27 · The public catalog lists API formats and routing groups per model. For example, it lists both Chat Completions and Messages for `claude-sonnet-4-6`. Match `supported_endpoint_types` to `supported_endpoint` to find the request path. Check the group rate before estimating input and output token costs. Refund, top-up fee and invoice terms remain unverified.
+
+The usage notice limits use to testing, verification, integration, development, study and research. Upstream sources are unspecified per group. Operator submission without independent API tests.
+
+[Pricing](https://imixai.xyz/pricing) · [Model catalog](https://imixai.xyz/api/pricing) · [Usage notice](https://imixai.xyz/api/notice) · [Operator submission #10](https://github.com/codefarmer4GDP/awesome-ai-api-cn/issues/10)
 
 ## How to compare services
 

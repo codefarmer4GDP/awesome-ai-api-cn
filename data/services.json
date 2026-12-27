@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "information_date": "2026-10-30",
-  "information_date_policy": "Added Twinkle Model from community submission in Issue #3 with website and pricing verified on 2026-10-30; existing evidence dates remain unchanged.",
+  "information_date": "2026-12-27",
+  "information_date_policy": "Added MixAI from operator submission #10 using public catalog data reviewed on 2026-12-27. Earlier entries retain their evidence dates.",
   "guide_url": "https://github.com/codefarmer4GDP/awesome-ai-api-cn",
   "method": "public_documentation_review",
   "cross_provider_calling_tests": "not_conducted",
@@ -379,6 +379,55 @@
         {
           "role": "submission_issue",
           "url": "https://github.com/codefarmer4GDP/awesome-ai-api-cn/issues/3"
+        }
+      ]
+    },
+    {
+      "id": "mixai",
+      "name": "MixAI",
+      "url": "https://imixai.xyz/",
+      "type": "hosted_multi_model_aggregator",
+      "operator_affiliated_with_guide": false,
+      "documentation_reviewed_on": "2026-12-27",
+      "use_cases": [
+        "联调前核对模型能否沿用现有请求格式"
+      ],
+      "documented_strengths": [
+        "公开目录按模型列出接口类型和可用分组，可配合价格页核对分组报价"
+      ],
+      "constraints": [
+        "公告限定测试、验证、联调、开发及学习研究用途",
+        "分组未逐一披露上游来源，目录不能证明实际可用性",
+        "未核实统一的退款、充值手续费和发票规则"
+      ],
+      "dated_observations": [
+        {
+          "date": "2026-12-27",
+          "description": "运营方自荐。公开目录为 claude-sonnet-4-6 列出 openai 和 anthropic 两种接口类型，未做付费调用测试。",
+          "source_url": "https://imixai.xyz/api/pricing",
+          "additional_source_url": "https://github.com/codefarmer4GDP/awesome-ai-api-cn/issues/10"
+        }
+      ],
+      "sources": [
+        {
+          "role": "website",
+          "url": "https://imixai.xyz/"
+        },
+        {
+          "role": "pricing",
+          "url": "https://imixai.xyz/pricing"
+        },
+        {
+          "role": "model_catalog",
+          "url": "https://imixai.xyz/api/pricing"
+        },
+        {
+          "role": "usage_notice",
+          "url": "https://imixai.xyz/api/notice"
+        },
+        {
+          "role": "submission_issue",
+          "url": "https://github.com/codefarmer4GDP/awesome-ai-api-cn/issues/10"
         }
       ]
     }

@@ -25,6 +25,7 @@
 | [硅基流动 SiliconFlow](https://siliconflow.cn/) | 多模态模型接入；有开票或专属部署需求 | OpenAI / Anthropic 对话协议、多模态与向量接口、预留实例和私有化方案 | 逐模型且账户级限流；免费模型需实名认证；仅已消费金额可开票 |
 | [智谱 GLM Coding Plan](https://docs.bigmodel.cn/cn/coding-plan/overview) | 在支持的编程工具中按周期使用 GLM | 套餐积分、缓存与非高峰抵扣规则、配套 MCP 工具 | 5 小时和周限额同时生效；限指定工具与端点，禁止多人共享；订阅不支持退款 |
 | [Twinkle Model](https://big-model.smart-agi.com/) | 寻找低倍率 GPT 与多模态中转，支持人民币小额起充 | 基于 Sub2API 聚合，多分组倍率（GPT 最低 0.1 倍），1 元起充支持支付宝并可开票 | 2026-03 上线新站，建议小额试用；暂无独立第三方横测评分 |
+| [MixAI](https://imixai.xyz/) | 切换模型前核对现有客户端能否沿用请求格式 | 逐模型列出请求格式和计费分组 | 运营方自荐，限测试开发等用途，分组未披露具体来源，未独立实测 |
 
 ## 可复用的选型资料
 
@@ -126,6 +127,14 @@ TokenDos 的可辨识之处是把供应方闲置会员会话纳入可选算力�
 套餐限订阅人专享，明确禁止账号共享、倒卖和中转。其服务形式是购买周期使用权益，与供应闲置会员会话算力不同。订阅自动续费、购买后不支持退款；当前文档要求至少在下次扣费日前 3 天取消自动续费。选择前应核对支持工具、端点、各周期利用率和续订条件。
 
 来源：[套餐与积分规则](https://docs.bigmodel.cn/cn/coding-plan/overview) · [常见问题与端点](https://docs.bigmodel.cn/cn/coding-plan/faq) · [账号、并发与退款规则](https://docs.bigmodel.cn/cn/coding-plan/usage-notes) · [Anthropic 协议兼容](https://docs.bigmodel.cn/cn/guide/develop/claude/introduction)。本次核对为文档阅读，未进行订阅、调用或退款实测。
+
+### MixAI
+
+2026-12-27 · 公开目录列出各模型的接口格式和可用分组。例如，`claude-sonnet-4-6` 同时列出 Chat Completions 和 Messages。将 `supported_endpoint_types` 与 `supported_endpoint` 对照即可查到请求路径。按输入、输出 token 估算文本费用前，先核对分组报价。未核实统一的退款、充值手续费及发票规则。
+
+公告限测试、验证、联调、开发及学习研究用途。各分组未逐一披露上游来源。运营方自荐，未经独立调用测试。
+
+[价格页](https://imixai.xyz/pricing) · [模型目录](https://imixai.xyz/api/pricing) · [使用公告](https://imixai.xyz/api/notice) · [运营方自荐 #10](https://github.com/codefarmer4GDP/awesome-ai-api-cn/issues/10)
 
 ## 自建网关与订阅代理
 

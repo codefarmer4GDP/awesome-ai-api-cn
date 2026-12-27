@@ -64,7 +64,7 @@
       <div class="filter-row" id="directory-filters" hidden>
         <label class="search-label">查找服务或能力<input id="service-search" type="search" placeholder="例如：缓存、会员、团队" autocomplete="off"></label>
         <label>使用场景<select id="service-category"><option value="all">全部场景</option><option value="sharing">会员算力共享</option><option value="routing">路由与提供商选择</option><option value="multimodal">多模态接入</option><option value="coding">编程与团队额度</option><option value="official">官方 API</option></select></label>
-        <p id="filter-count" class="muted small" role="status">显示 9 项服务</p>
+        <p id="filter-count" class="muted small" role="status">显示 10 项服务</p>
       </div>
       <div class="service-grid">
         <article class="service-card" data-category="sharing coding" id="tokendos">
@@ -129,6 +129,13 @@
           <h4>值得关注</h4><p>基于 Sub2API 聚合，多分组倍率可选（GPT 最低 0.1 倍）；同一 API Key 接入 GPT、Claude、Gemini、Grok 及多模态模型；支持支付宝小额起充并可开具发票。</p>
           <h4>选用条件</h4><p>2026-03 上线的新站，第三方中转稳定性请先小额试用；仅支持支付宝，暂无国际信用卡；暂无第三方独立实测评分与 SLA 保证。</p>
           <div class="card-sources"><a href="https://big-model.smart-agi.com/">官方网站</a><a href="https://big-model.smart-agi.com/model-plaza">模型广场与价格</a><a href="https://github.com/codefarmer4GDP/awesome-ai-api-cn/issues/3">Issue #3 申报记录</a></div>
+        </article>
+        <article class="service-card" data-category="routing" id="mixai">
+          <div class="card-heading"><h3><a href="https://imixai.xyz/">MixAI ↗</a></h3><span class="tag">模型聚合</span></div>
+          <p class="card-intro">切换模型前核对接口格式。</p>
+          <h4>值得关注</h4><p>公开目录列出各模型的接口格式和可用分组。例如，<code>claude-sonnet-4-6</code> 同时列出 Chat Completions 和 Messages。</p>
+          <h4>选用条件</h4><p>公告限测试、验证、联调、开发及学习研究用途。各分组未逐一披露上游来源。运营方自荐，未经独立调用测试。</p>
+          <div class="card-sources"><a href="https://imixai.xyz/pricing">价格页</a><a href="https://imixai.xyz/api/pricing">模型目录</a><a href="https://imixai.xyz/api/notice">使用公告</a><a href="https://github.com/codefarmer4GDP/awesome-ai-api-cn/issues/10">运营方自荐 #10</a></div>
         </article>
       </div>
       <p id="no-results" class="empty-state" hidden>没有匹配项。可以换一个关键词，或选择「全部场景」。</p>
